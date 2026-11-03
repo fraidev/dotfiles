@@ -1,0 +1,34 @@
+# Secrets — keep local only
+auth.json
+**/auth.json
+.env
+.env.*
+
+# Pi runtime (this directory is ~/.pi/agent via the ~/.pi symlink)
+sessions/
+cache/
+git/
+models-store.json
+trust.json
+mcp-cache.json
+mcp-npx-cache.json
+run-history.jsonl
+session-manager-config.toml
+pi-crash.log
+tmp/
+
+# Dependencies / generated environments
+node_modules/
+**/node_modules/
+.venv/
+**/.venv/
+
+# Python junk
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+*.log

@@ -22,6 +22,9 @@ in
     ".gitconfig".source = link "git/gitconfig.symlink";
     ".gitignore_global".source = link "git/gitignore_global.symlink";
     ".rgrc".source = link "rgrc.symlink";
+    # Pi agent dir is ~/.pi/agent. Runtime (auth, sessions, cache) stays in
+    # this tree and is gitignored; see pi/agent/.gitignore.
+    ".pi".source = link "pi";
   };
 
   # config/* dirs -> ~/.config/<name>  (was: symlink config/* in install.sh)
@@ -66,6 +69,7 @@ in
     zig_0_15 # 0.15.2
     kubectl
     k9s
+    kubernetes-helm
     postgresql
     cmake
     llvm

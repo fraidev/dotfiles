@@ -1,0 +1,9 @@
+{
+  "lastChangelogVersion": "1.5.0",
+  "defaultProvider": "xai",
+  "defaultModel": "grok-4.7",
+  "defaultThinkingLevel": "high",
+  "theme": "dark",
+  "packages": [],
+  "deviceId": "e04a3c16-3c5d-4658-8c58-b8003472f02d"
+}
