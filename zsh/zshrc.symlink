@@ -259,19 +259,46 @@ export STREAMFY_DIR="$HOME/workspace/streamfy-io/streamfy"
 alias sfyd="$HOME/workspace/streamfy/target/debug/streamfy"
 alias sfyr="$HOME/workspace/streamfy/target/release/streamfy"
 
-#nix
-nixus() {
-    local profile
-    case "$(uname)" in
-        Darwin) profile="frai-mac" ;;
-        Linux)  profile="frai-linux" ;;
+# nix
+# nixu  — flake update
+# nixs  — home-manager switch
+# nixus — update, then switch
+_nix_hm_profile() {
+    case "$(uname -s)" in
+        Darwin) print -r -- frai-mac ;;
+        Linux)  print -r -- frai-linux ;;
         *)
-            echo "nixus: unsupported OS: $(uname)" >&2
+            print -u2 -- "$1: unsupported OS: $(uname -s)"
             return 1
             ;;
     esac
-    cd "$DOTFILES" && nix flake update && nix run home-manager/master -- switch --flake ".#$profile"
 }
+
+_nix_hm_run() {
+    local cmd=$1
+    shift
+    [[ -d ${DOTFILES:-} ]] || {
+        print -u2 -- "$cmd: DOTFILES is not a directory: ${DOTFILES:-<unset>}"
+        return 1
+    }
+    (cd "$DOTFILES" && "$@")
+}
+
+nixu() {
+    _nix_hm_run nixu nix flake update
+}
+
+nixs() {
+    local profile
+    profile=$(_nix_hm_profile nixs) || return
+    _nix_hm_run nixs nix run home-manager/master -- switch --flake ".#$profile"
+}
+
+nixus() {
+    _nix_hm_profile nixus >/dev/null || return
+    nixu && nixs
+}
+
 
 source "$DOTFILES/zsh/utils.zsh"
 source "$DOTFILES/zsh/prompt.zsh"

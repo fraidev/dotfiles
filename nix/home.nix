@@ -66,7 +66,8 @@ in
     beam28Packages.erlang
     beam28Packages.elixir_1_20
     go
-    zig_0_15 # 0.15.2
+    bun
+    zig_0_16
     kubectl
     k9s
     kubernetes-helm

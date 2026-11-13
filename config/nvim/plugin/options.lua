@@ -1,6 +1,5 @@
 local opt = vim.opt
 local g = vim.g
-local opt_local = vim.opt_local
 
 ----- Interesting Options -----
 
@@ -43,7 +42,13 @@ vim.opt.fixeol = false
 vim.opt.laststatus = 3
 
 ----- Obsidian -----
-opt_local.conceallevel = 2 --" 0: no conceal, 1: conceal some, 2: conceal all
+-- Buffer-local only. Setting this at startup does not apply to notes opened later.
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = "markdown",
+  callback = function()
+    vim.opt_local.conceallevel = 2 -- 0: no conceal, 1: conceal some, 2: conceal all
+  end,
+})
 
 ----- Global Variables -----
 

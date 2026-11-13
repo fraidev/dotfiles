@@ -89,7 +89,7 @@ config.window_padding = {
 -- config.font = wezterm.font "cascadia mono"
 -- config.font = wezterm.font "Comic Code Ligatures"
 -- config.font = wezterm.font "Comic Code Ligatures Light"
-config.font = wezterm.font "Comic Code Ligatures SemiBold"
+-- config.font = wezterm.font "Comic Code Ligatures SemiBold"
 -- config.font = wezterm.font "Comic Code Ligatures UltraLight"
 -- config.font = wezterm.font "Comic Code Ligatures Thin"
 -- config.font = wezterm.font "Comic Code Ligatures Light"
@@ -99,7 +99,7 @@ config.font = wezterm.font "Comic Code Ligatures SemiBold"
 -- else
     -- config.font = wezterm.font "Fira Code"
 -- end
--- config.font = wezterm.font "Menlo"
+config.font = wezterm.font "Menlo"
 
 config.enable_kitty_keyboard = true
 
@@ -109,9 +109,12 @@ local act = wezterm.action
 config.font_size = 14.0
 
 config.keys = {
-    {key="Enter", mods="SHIFT", action=wezterm.action{SendString="\x1b\r"}},
     {key = "PageUp", mods = "SHIFT", action = act.ScrollByPage(-1)},
-    {key = "PageDown", mods = "SHIFT", action = act.ScrollByPage(1)}
+    {key = "PageDown", mods = "SHIFT", action = act.ScrollByPage(1)},
+    -- Reload config on Ctrl+Shift+R (instead of Ctrl+R)
+    {key = "r", mods = "CTRL|SHIFT", action = act.ReloadConfiguration},
+    -- Let Ctrl+R pass through to the shell (reverse search)
+    {key = "r", mods = "CTRL", action = act.SendKey{key = "r", mods = "CTRL"}},
 }
 
 -- and finally, return the configuration to wezterm
