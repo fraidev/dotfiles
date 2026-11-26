@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.5.2",
+  "lastChangelogVersion": "1.6.1",
   "defaultProvider": "xai",
   "defaultModel": "grok-4.7",
   "defaultThinkingLevel": "high",
@@ -9,18 +9,19 @@
     "npm:pi-claude-subscription-connector",
     "npm:@ogulcancelik/pi-session-recall",
     "npm:@ogulcancelik/pi-auto-permissions",
-    "npm:@ogulcancelik/pi-codex-subagents",
     "npm:@ogulcancelik/pi-ghost",
     "npm:@ogulcancelik/pi-herdr",
     "npm:@ogulcancelik/pi-herdr-worktree-jump",
     "../../workspace/pi-extensions/packages/pi-tool-groups",
-    "https://github.com/ayghri/i-have-adhd"
+    "https://github.com/ayghri/i-have-adhd",
+    "npm:@tintinweb/pi-subagents"
   ],
   "deviceId": "e04a3c16-3c5d-4658-8c58-b8003472f02d",
   "extensionChangelogVersions": {
     "{\"source\":\"npm:@czottmann/pi-automode\",\"scope\":\"user\"}": "1.17.0",
     "{\"source\":\"npm:pi-claude-subscription-connector\",\"scope\":\"user\"}": "1.3.0",
-    "{\"source\":\"npm:@gotgenes/pi-anthropic-auth\",\"scope\":\"user\"}": "3.4.4"
+    "{\"source\":\"npm:@gotgenes/pi-anthropic-auth\",\"scope\":\"user\"}": "3.4.4",
+    "{\"source\":\"npm:@tintinweb/pi-subagents\",\"scope\":\"user\"}": "0.26.3"
   },
   "modelThinkingLevels": {
     "xai/grok-4.7": "xhigh"

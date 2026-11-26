@@ -187,6 +187,9 @@ setup_macos() {
         return
     fi
 
+    echo "Do not write .DS_Store on USB and SD cards"
+    defaults write com.apple.desktopservices DSDontWriteUSBStores -bool true
+
     echo "Finder: show all filename extensions"
     defaults write NSGlobalDomain AppleShowAllExtensions -bool true
 
