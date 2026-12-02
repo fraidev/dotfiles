@@ -259,6 +259,12 @@ export STREAMFY_DIR="$HOME/workspace/streamfy-io/streamfy"
 alias sfyd="$HOME/workspace/streamfy/target/debug/streamfy"
 alias sfyr="$HOME/workspace/streamfy/target/release/streamfy"
 
+# pi. noglob so ? stays literal, e.g. q 2+2?
+q() {
+  pi -p "$1"
+}
+alias q='noglob q'
+
 # nix
 # nixu  — flake update
 # nixs  — home-manager switch

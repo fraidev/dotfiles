@@ -85,5 +85,6 @@ in
     just
     zoxide
     hugo
+    mosh
   ];
 }

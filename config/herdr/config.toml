@@ -133,6 +133,7 @@ command = "herdr-sync-tab-names"
 description = "sync tab names from cwd"
 
 [ui]
+sidebar_collapsed_mode = "compact"
 mouse_capture = true
 copy_on_select = true
 pane_borders = true
