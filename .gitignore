@@ -24,3 +24,5 @@ result
 
 # scratch pi sessions created by pis()
 pi/custom_session/
+/pi/agent/bin
+/pi/agent/install
