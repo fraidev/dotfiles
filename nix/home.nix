@@ -89,5 +89,6 @@ in
     hugo
     mosh
     agent-browser
+    herdr
   ];
 }
