@@ -1,5 +1,3 @@
-
-
 **Comments**: Keep code comments minimal; only explain non-standard patterns
 
 

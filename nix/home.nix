@@ -88,5 +88,6 @@ in
     zoxide
     hugo
     mosh
+    agent-browser
   ];
 }

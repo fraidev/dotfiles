@@ -20,6 +20,17 @@
     "claude-code"
   ],
   "skills": {
+    "agent-browser": {
+      "commit": "e461e8e92fc8b90d1952259f52b0351045ee6594",
+      "installedAt": "2026-12-27T03:14:15.259Z",
+      "pluginName": "agent-browser",
+      "skillFolderHash": "e1c4aba8ccbebe60881bd234b1bd11dce01e4cc2",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-browser.git",
+      "updatedAt": "2026-12-27T03:14:15.259Z"
+    },
     "find-skills": {
       "installedAt": "2026-11-04T13:07:49.631Z",
       "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
@@ -37,6 +48,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/github/gh-stack.git",
       "updatedAt": "2026-08-24T20:40:22Z"
+    },
+    "llm-council": {
+      "commit": "0f95431a3e6c38f41de0f7f65cef55a991f00015",
+      "installedAt": "2026-12-27T03:17:49.542Z",
+      "skillFolderHash": "1f6c7ba8f4a7a26772e9866dc56f67f34dd219fb",
+      "skillPath": "llm-council/SKILL.md",
+      "source": "gcpdev/llm-council-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/gcpdev/llm-council-skill.git",
+      "updatedAt": "2026-12-27T03:17:49.542Z"
     },
     "preflight": {
       "installedAt": "2026-11-04T13:07:47.612Z",
