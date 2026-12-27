@@ -1,0 +1,82 @@
+{
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "cline",
+    "codex",
+    "cursor",
+    "droid",
+    "fx",
+    "gemini-cli",
+    "github-copilot",
+    "kilo",
+    "kimi-code-cli",
+    "opencode",
+    "pi",
+    "warp",
+    "zed",
+    "claude-code"
+  ],
+  "skills": {
+    "find-skills": {
+      "installedAt": "2026-11-04T13:07:49.631Z",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-11-04T13:07:49.631Z"
+    },
+    "gh-stack": {
+      "installedAt": "2026-07-30T22:12:53Z",
+      "skillFolderHash": "c95c8b5b4dd850f3fef007b304428f5684f2fb87",
+      "skillPath": "skills/gh-stack/SKILL.md",
+      "source": "github/gh-stack",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/github/gh-stack.git",
+      "updatedAt": "2026-08-24T20:40:22Z"
+    },
+    "preflight": {
+      "installedAt": "2026-11-04T13:07:47.612Z",
+      "skillFolderHash": "fe614fea75fa20e6b2c7879c9a8319fb38fa962f",
+      "skillPath": "skills/preflight/SKILL.md",
+      "source": "ogulcancelik/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ogulcancelik/agent-skills.git",
+      "updatedAt": "2026-11-04T13:07:47.612Z"
+    },
+    "socratic-tutor": {
+      "commit": "45a7e47ad18b692e0df94df5619bc38b482f3d51",
+      "installedAt": "2026-12-27T00:03:58.791Z",
+      "skillFolderHash": "13f2666c7b404ce5a0a4b93a3613b99e415a48bc",
+      "skillPath": "socratic-tutor/SKILL.md",
+      "source": "janestreet/agent_skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/janestreet/agent_skills.git",
+      "updatedAt": "2026-12-27T00:03:58.791Z"
+    },
+    "ste80-humanizer": {
+      "installMode": "copy",
+      "installedAt": "2026-11-13T17:02:34.014Z",
+      "pluginName": "ste80-humanizer",
+      "skillFolderHash": "99bc468482599f5d75f595e2c1adf893ebff4d8f",
+      "skillPath": "SKILL.md",
+      "source": "Dodaios/ste80-humanizer",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Dodaios/ste80-humanizer.git",
+      "updatedAt": "2026-11-13T17:02:34.014Z"
+    },
+    "web-search": {
+      "installedAt": "2026-11-04T13:07:47.617Z",
+      "skillFolderHash": "82e1ecefc0aea7edd8f3c86374ea1c54738ca0d2",
+      "skillPath": "skills/web-search/SKILL.md",
+      "source": "ogulcancelik/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ogulcancelik/agent-skills.git",
+      "updatedAt": "2026-11-04T13:07:47.617Z"
+    }
+  },
+  "version": 3
+}

@@ -21,3 +21,6 @@ result
 
 # local AI / editor tooling
 .claude/
+
+# scratch pi sessions created by pis()
+pi/custom_session/

@@ -265,6 +265,17 @@ q() {
 }
 alias q='noglob q'
 
+# scratch pi: new cwd under ~/.pi/custom_session/, not the current project
+pis() {
+  mkdir -p -- "$HOME/.pi/custom_session" || return
+  local dir
+  dir=$(mktemp -d "$HOME/.pi/custom_session/$(date +%Y%m%d-%H%M%S)-XXXX") || return
+  cd -- "$dir" && pi "$@"
+}
+
+# nexus
+alias nx="$HOME/workspace/cumbuca/nexus-cli/target/debug/nexus-cli"
+
 # nix
 # nixu  — flake update
 # nixs  — home-manager switch
@@ -431,3 +442,6 @@ autoload -Uz compinit && compinit -C
 
 # z
 eval "$(zoxide init --cmd cd zsh)"
+
+# Pi
+export PATH="/Users/frai/.pi/agent/bin:$PATH"

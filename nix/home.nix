@@ -25,6 +25,8 @@ in
     # Pi agent dir is ~/.pi/agent. Runtime (auth, sessions, cache) stays in
     # this tree and is gitignored; see pi/agent/.gitignore.
     ".pi".source = link "pi";
+    # Skills install into ~/.agents. Same live symlink as .pi.
+    ".agents".source = link "agents";
   };
 
   # config/* dirs -> ~/.config/<name>  (was: symlink config/* in install.sh)

@@ -1,0 +1,6 @@
+# Installed skill dependencies. Each skill can reinstall its own.
+node_modules/
+**/node_modules/
+
+.DS_Store
+*.log

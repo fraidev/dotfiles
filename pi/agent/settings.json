@@ -1,9 +1,14 @@
 {
-  "lastChangelogVersion": "1.7.0",
+  "lastChangelogVersion": "1.12.0",
   "defaultProvider": "xai",
   "defaultModel": "grok-4.7",
   "defaultThinkingLevel": "high",
   "theme": "dark",
+  "skills": [
+    "~/workspace/secret_skills",
+    "~/workspace/cumbuca/skills",
+    "~/.agents/skills/"
+  ],
   "packages": [
     "npm:pi-vim-editor",
     "npm:pi-claude-subscription-connector",
@@ -22,7 +27,7 @@
     "{\"source\":\"npm:@czottmann/pi-automode\",\"scope\":\"user\"}": "1.17.0",
     "{\"source\":\"npm:pi-claude-subscription-connector\",\"scope\":\"user\"}": "1.3.0",
     "{\"source\":\"npm:@gotgenes/pi-anthropic-auth\",\"scope\":\"user\"}": "3.4.4",
-    "{\"source\":\"npm:@tintinweb/pi-subagents\",\"scope\":\"user\"}": "0.26.3",
+    "{\"source\":\"npm:@tintinweb/pi-subagents\",\"scope\":\"user\"}": "0.27.0",
     "{\"source\":\"git:github.com/ai-outfitter/deepwork\",\"scope\":\"user\"}": "0.3.0"
   },
   "modelThinkingLevels": {
@@ -31,5 +36,6 @@
   "warnings": {
     "anthropicExtraUsage": false
   },
-  "hideThinkingBlock": true
+  "hideThinkingBlock": true,
+  "radiusIntroShown": true
 }
